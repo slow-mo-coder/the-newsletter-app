@@ -1,0 +1,6 @@
+.venv
+.idea
+src
+.python-version
+pyproject.toml
+uv.lock
