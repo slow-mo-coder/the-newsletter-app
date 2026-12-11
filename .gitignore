@@ -1,6 +1,7 @@
 .venv
 .idea
 src
+.env
 .python-version
 pyproject.toml
 uv.lock
