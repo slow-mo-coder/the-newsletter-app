@@ -5,3 +5,5 @@ src
 .python-version
 pyproject.toml
 uv.lock
+bonus.py
+category_workaround.txt
